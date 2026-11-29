@@ -1,0 +1,14 @@
+{
+  "extraKnownMarketplaces": {
+    "caveman": { "source": { "source": "github", "repo": "juliusbrussee/caveman" } },
+    "ponytail": { "source": { "source": "github", "repo": "dietrichgebert/ponytail" } },
+    "karpathy-skills": { "source": { "source": "github", "repo": "multica-ai/andrej-karpathy-skills" } },
+    "graphify": { "source": { "source": "github", "repo": "Graphify-Labs/graphify" } }
+  },
+  "enabledPlugins": {
+    "caveman@caveman": true,
+    "ponytail@ponytail": true,
+    "andrej-karpathy-skills@karpathy-skills": true,
+    "graphify@graphify": true
+  }
+}
