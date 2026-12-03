@@ -10,5 +10,11 @@
     "ponytail@ponytail": true,
     "andrej-karpathy-skills@karpathy-skills": true,
     "graphify@graphify": true
+  },
+  "permissions": {
+    "allow": [
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
   }
 }
