@@ -1,5 +1,6 @@
 {
   "enableWorkflows": true,
+  "autoCompactWindow": 1000000,
   "extraKnownMarketplaces": {
     "caveman": { "source": { "source": "github", "repo": "juliusbrussee/caveman" } },
     "ponytail": { "source": { "source": "github", "repo": "dietrichgebert/ponytail" } },
