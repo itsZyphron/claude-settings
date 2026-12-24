@@ -1,4 +1,5 @@
 {
+  "enableWorkflows": true,
   "extraKnownMarketplaces": {
     "caveman": { "source": { "source": "github", "repo": "juliusbrussee/caveman" } },
     "ponytail": { "source": { "source": "github", "repo": "dietrichgebert/ponytail" } },
