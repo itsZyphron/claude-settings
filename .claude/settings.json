@@ -5,13 +5,17 @@
     "caveman": { "source": { "source": "github", "repo": "juliusbrussee/caveman" } },
     "ponytail": { "source": { "source": "github", "repo": "dietrichgebert/ponytail" } },
     "karpathy-skills": { "source": { "source": "github", "repo": "multica-ai/andrej-karpathy-skills" } },
-    "graphify": { "source": { "source": "github", "repo": "Graphify-Labs/graphify" } }
+    "graphify": { "source": { "source": "github", "repo": "Graphify-Labs/graphify" } },
+    "humanizer": { "source": { "source": "github", "repo": "blader/humanizer" } },
+    "claude-watch-video": { "source": { "source": "github", "repo": "MarcinSufa/claude-watch-video" } }
   },
   "enabledPlugins": {
     "caveman@caveman": true,
     "ponytail@ponytail": true,
     "andrej-karpathy-skills@karpathy-skills": true,
-    "graphify@graphify": true
+    "graphify@graphify": true,
+    "humanizer@humanizer": true,
+    "watch-video@claude-watch-video": true
   },
   "permissions": {
     "allow": [
