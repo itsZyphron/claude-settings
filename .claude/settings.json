@@ -3,12 +3,20 @@
     "caveman": { "source": { "source": "github", "repo": "juliusbrussee/caveman" } },
     "ponytail": { "source": { "source": "github", "repo": "dietrichgebert/ponytail" } },
     "karpathy-skills": { "source": { "source": "github", "repo": "multica-ai/andrej-karpathy-skills" } },
-    "graphify": { "source": { "source": "github", "repo": "Graphify-Labs/graphify" } }
+    "graphify": { "source": { "source": "github", "repo": "Graphify-Labs/graphify" } },
+    "antialgorithm": { "source": { "source": "github", "repo": "mankidev/antialgorithm" } }
   },
   "enabledPlugins": {
     "caveman@caveman": true,
     "ponytail@ponytail": true,
     "andrej-karpathy-skills@karpathy-skills": true,
-    "graphify@graphify": true
+    "graphify@graphify": true,
+    "antialgorithm@antialgorithm": true
+  },
+  "permissions": {
+    "allow": [
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
   }
 }
